@@ -1,11 +1,4 @@
 -- Active: 1781127404985@@127.0.0.1@3307@techfactory_db
-drop table colaboradores;
-drop table suporte_tecnico;
-drop table categorias;
-drop table equipamento;
-drop table fornecedores;
-drop table manutencoes;
-
 
 
 create table setores (
