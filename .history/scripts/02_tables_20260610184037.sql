@@ -1,0 +1,11 @@
+-- Active: 1781127404985@@127.0.0.1@3307@techfactory_db
+create table setores (
+    id_setor int primary key auto_increment,
+    nome_setores varchar(250) not null
+    localizacao varchar(250) not null
+);
+
+create table colaboradores (
+    id_colaborador int primary key auto_increment
+    nome_colaborador varchar (250)
+)

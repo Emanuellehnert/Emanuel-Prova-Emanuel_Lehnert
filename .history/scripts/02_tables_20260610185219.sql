@@ -1,0 +1,36 @@
+-- Active: 1781127404985@@127.0.0.1@3307@techfactory_db
+create table setores (
+    id_setor int primary key auto_increment,
+    nome_setores varchar(200) not null,
+    localizacao varchar(200) not null
+);
+
+create table colaboradores (
+    id_colaborador int primary key auto_increment,
+    nome_colaborador varchar (200),
+    cpf varchar (14) unique,
+    email varchar(200) not null unique,
+    cargo varchar(200) not null,
+    data_admissao date not null,
+    id_setor int,
+    Foreign Key (id_setor) REFERENCES (id_setor)
+);
+
+create table equipamento (
+    id_equipamento int primary key auto_increment,
+    nome_equipamento varchar (200) not null,
+    descricao text not null,
+    fabricante varchar(200),
+    modelo varchar(200),
+    data_compra date not null,
+    status_equipamento varchar (200) not null
+    id_categorias int,
+    Foreign Key (id_categorias) REFERENCES (id_categorias)
+);
+
+create table categorias (
+    id_categorias int primary key auto increment,
+    nome_categorias varchar (200) not null
+);
+    
+crate table 

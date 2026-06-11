@@ -1,0 +1,11 @@
+-- Active: 1781127404985@@127.0.0.1@3307@techfactory_db
+insert into setores (id_setor, nome_setores, localizacao),
+("1", "Produção","Predio A"),
+("2", "Engenharia","Predio B"),
+("3", "Qualidade","Predio C"),
+("4", "Logística","Predio D")
+("5", "Tecnologia da Informação","Predio E");
+
+insert into colaboradores (id_colaborador, nome_colaborador, cpf, email, cargo, data_admissao),
+("1", "Robson","105.289.034-92", "Robson123@gmail.com", "Chefe", "2026-12-30"),
+("2", "Cleiton","134.234.025-91", "Cleiton123@gmail.com", "Gerente", "2026-11-29"),

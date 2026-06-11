@@ -1,0 +1,117 @@
+-- Active: 1781127404985@@127.0.0.1@3307@techfactory_db
+-- 1
+select *
+from setores;
+
+--2 
+
+
+
+
+
+
+
+
+
+
+
+-- 8
+select id_equipamento
+from equipamento
+inner join categorias
+on equipamento.id_categorias = categorias.id_categorias
+where id_categorias
+
+
+
+
+
+
+--10 
+select *
+from fornecedores
+where telefone is not null;
+
+
+--11
+
+select *
+from equipamento
+where descricao like '%Notbook%';
+
+
+--12
+select *
+from suporte_tecnico
+where prioridade = 'Alto';
+
+--13
+select *
+from suporte_tecnico
+where status_chamado ='Em andamento';
+
+
+--14
+select *
+from equipamento
+order by data_compra asc;
+
+--15
+select *
+from equipamento
+order by data_compra desc;
+
+--16
+
+select count(*) as Todos_equipamentos
+from colaboradores;
+
+--17 
+select count(*) as Total_equipamentos
+from equipamento;
+
+--18
+select min(data_admissao) as Data_passada
+from colaboradores;
+
+--19 arrumar
+select categorias.nome_categorias, count(equipamento.id_equipamento) as Quantidade
+from fornecedores
+join equipamento
+on fornecedores.id_fornecedor = equipamento.id_fornecedor
+group by fornecedores.razao_social;
+--20
+
+select fornecedores.razao_social, count(equipamento.id_equipamento) as Quantidade
+from fornecedores
+join equipamento
+on fornecedores.id_fornecedor = equipamento.id_fornecedor
+group by fornecedores.razao_social;
+
+--21
+select colaboradores.nome_colaborador, setores.nome_setores
+from colaboradores
+join departamentos
+on coloboradores.id_categoria = setores.id_categoria;
+
+--22
+
+
+
+
+
+
+--23
+select equipamento.descricao, fornecedores.razao_social, equipamento.status_equipamento
+from equipamento
+join fornecedores
+on equipamento.id_fornecedor = fornecedores.id_fornecedor;
+
+--24
+
+select *
+from equipamento
+where data_aquisicao =
+(
+    selectmac(data_aquisao)
+)

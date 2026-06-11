@@ -1,0 +1,18 @@
+-- Active: 1781127404985@@127.0.0.1@3307@techfactory_db
+
+
+
+
+
+
+
+
+
+
+
+-- 8
+select id_equipamento
+from equipamento
+inner join categorias
+on equipamento.id_categorias = categorias.id_categorias
+wher categoria
